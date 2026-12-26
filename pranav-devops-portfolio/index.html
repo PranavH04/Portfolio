@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pranav Hatwar — Cloud & DevOps Engineer portfolio. Projects in AWS, Docker, Kubernetes, Jenkins and CI/CD." />
+  <meta name="theme-color" content="#090d18" />
+  <title>Pranav Hatwar | Cloud & DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">P</span><span>pranav<span class="accent">.</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://github.com/PranavH04" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO ENTRY-LEVEL OPPORTUNITIES</div>
+        <p class="overline">HELLO, I'M</p>
+        <h1>Pranav <span class="gradient-text">Hatwar.</span></h1>
+        <h2>Cloud &amp; <span class="accent">DevOps</span> Engineer</h2>
+        <p class="hero-description">I build, automate, and deploy applications using cloud infrastructure and modern DevOps tools. I enjoy turning manual workflows into repeatable, reliable processes.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↓</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/PranavH04" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/pranav-hatwar-4a0784278/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <span class="social-divider"></span><span class="location">Pune, India</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Cloud and DevOps illustration">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="terminal">
+          <div class="terminal-top"><div class="window-dots"><i></i><i></i><i></i></div><span>pranav@devops: ~</span><span class="terminal-lock">⌑</span></div>
+          <div class="terminal-body">
+            <p><span class="term-muted">➜</span> <span class="term-green">whoami</span></p>
+            <p class="term-output">cloud-devops-engineer</p>
+            <p><span class="term-muted">➜</span> <span class="term-green">cat skills.txt</span></p>
+            <p class="term-output">AWS · Linux · Docker</p>
+            <p class="term-output">Jenkins · Kubernetes</p>
+            <p class="term-output">Terraform · CI/CD · Git</p>
+            <p><span class="term-muted">➜</span> <span class="term-green">./deploy.sh</span></p>
+            <p class="term-success">✓ deployment pipeline ready<span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="float-chip chip-aws"><span>☁</span> AWS</div>
+        <div class="float-chip chip-docker"><span>▣</span> Docker</div>
+        <div class="float-chip chip-k8s"><span>◈</span> Kubernetes</div>
+        <div class="visual-caption">BUILD <b>→</b> AUTOMATE <b>→</b> DEPLOY</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Engineering with a <span class="gradient-text">builder's mindset.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-main"><p class="lead">I'm a Computer Engineering graduate focused on Cloud and DevOps engineering.</p><p>I'm developing practical skills in cloud infrastructure, Linux administration, containerization, orchestration, and CI/CD automation. I like learning by building projects, troubleshooting real deployment issues, and documenting what I learn.</p><p>My current goal is to contribute to a team where I can grow as a Cloud / DevOps Engineer while helping make software delivery smoother and more dependable.</p></div>
+        <div class="about-facts">
+          <div class="fact"><span class="fact-number">01</span><div><b>Cloud first</b><small>AWS fundamentals &amp; infrastructure</small></div></div>
+          <div class="fact"><span class="fact-number">02</span><div><b>Automation minded</b><small>CI/CD and repeatable workflows</small></div></div>
+          <div class="fact"><span class="fact-number">03</span><div><b>Always learning</b><small>Hands-on labs and project work</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading"><span class="section-index">02 / TOOLKIT</span><h2>Tools I work <span class="gradient-text">with.</span></h2><p class="section-intro">A growing toolkit for building, shipping, and operating applications.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud &amp; Infrastructure</h3><div class="tags"><span>AWS</span><span>EC2</span><span>VPC</span><span>IAM</span><span>Route 53</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>DevOps &amp; CI/CD</h3><div class="tags"><span>Jenkins</span><span>GitHub Actions</span><span>Git</span><span>GitHub</span></div></article>
+          <article class="skill-card"><div class="skill-icon">▣</div><h3>Containers &amp; Orchestration</h3><div class="tags"><span>Docker</span><span>Docker Compose</span><span>Kubernetes</span><span>Helm</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Systems &amp; IaC</h3><div class="tags"><span>Linux</span><span>Ubuntu</span><span>Terraform</span><span>Networking</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌬</div><h3>Build &amp; Monitoring</h3><div class="tags"><span>Maven</span><span>Prometheus</span><span>Trivy</span><span>SonarQube</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌨</div><h3>Development</h3><div class="tags"><span>Java</span><span>Python</span><span>Node.js</span><span>Django</span><span>MySQL</span></div></article>
+        </div>
+        <p class="fine-print">Skill list reflects tools and technologies studied or used in projects; proficiency varies by tool.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><span class="section-index">03 / SELECTED WORK</span><h2>Projects built to <span class="gradient-text">learn by doing.</span></h2><p class="section-intro">A few hands-on projects focused on application delivery and DevOps practices.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-top"><span class="project-number">PROJECT 01</span><span class="project-type">CI/CD AUTOMATION</span></div>
+          <div class="project-art art-jenkins"><div class="pipeline"><span>CODE</span><i>→</i><span>BUILD</span><i>→</i><span>TEST</span><i>→</i><span class="pipeline-final">DEPLOY</span></div><div class="art-label">AUTOMATED PIPELINE</div></div>
+          <div class="project-content"><h3>Java + Jenkins CI/CD</h3><p>Automated build and delivery workflow for a Java application using Jenkins and Maven, with a focus on repeatable pipeline execution.</p><div class="tags"><span>Java</span><span>Jenkins</span><span>Maven</span><span>CI/CD</span></div><div class="project-links"><a href="https://github.com/PranavH04" target="_blank" rel="noreferrer">View on GitHub ↗</a><span>01 / 03</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">PROJECT 02</span><span class="project-type">CONTAINERIZATION</span></div>
+          <div class="project-art art-django"><div class="app-window"><div class="app-bar"><i></i><i></i><i></i></div><div class="app-lines"><b></b><span></span><span></span><span></span></div></div><div class="art-label">NOTES APPLICATION</div></div>
+          <div class="project-content"><h3>Django Notes App</h3><p>Containerized a Django notes application and practised deploying it with Kubernetes resources.</p><div class="tags"><span>Django</span><span>Docker</span><span>Kubernetes</span></div><div class="project-links"><a href="https://github.com/PranavH04" target="_blank" rel="noreferrer">View on GitHub ↗</a><span>02 / 03</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">PROJECT 03</span><span class="project-type">DEVOPS PIPELINE</span></div>
+          <div class="project-art art-node"><div class="node-mark">JS</div><div class="node-flow"><span>APP</span><i>→</i><span>IMAGE</span><i>→</i><span>HUB</span></div><div class="art-label">BUILD &amp; PUSH WORKFLOW</div></div>
+          <div class="project-content"><h3>Node.js Docker Automation</h3><p>Built a Node.js and Express application, containerized it, and configured GitHub Actions to build and push Docker images.</p><div class="tags"><span>Node.js</span><span>Docker</span><span>GitHub Actions</span></div><div class="project-links"><a href="https://github.com/PranavH04" target="_blank" rel="noreferrer">View on GitHub ↗</a><span>03 / 03</span></div></div>
+        </article>
+      </div>
+      <div class="github-callout"><div><span class="section-index">MORE CODE, MORE EXPERIMENTS</span><h3>Explore my GitHub repositories.</h3></div><a class="button button-secondary" href="https://github.com/PranavH04" target="_blank" rel="noreferrer">Visit GitHub ↗</a></div>
+    </section>
+
+    <section class="section section-alt" id="approach">
+      <div class="container approach-wrap"><div><span class="section-index">04 / HOW I WORK</span><h2>Learn. Build.<br><span class="gradient-text">Improve. Repeat.</span></h2></div><div class="approach-list"><div><span>01</span><p><b>Understand the problem</b><small>Start with the requirement and the system behind it.</small></p></div><div><span>02</span><p><b>Build and automate</b><small>Use practical tools to create repeatable workflows.</small></p></div><div><span>03</span><p><b>Test and troubleshoot</b><small>Investigate failures and improve reliability.</small></p></div><div><span>04</span><p><b>Document and share</b><small>Keep work understandable, reproducible, and useful.</small></p></div></div></div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <span class="section-index">05 / CONTACT</span><h2>Let's build something <span class="gradient-text">reliable.</span></h2><p class="contact-copy">I'm interested in entry-level Cloud and DevOps opportunities. If you're hiring or would like to connect, feel free to reach out.</p>
+      <a class="email-link" href="mailto:pranavhatwar124@gmail.com">pranavhatwar124@gmail.com <span>↗</span></a>
+      <div class="contact-actions"><a class="button button-primary" href="mailto:pranavhatwar124@gmail.com">Send me an email ↗</a><a class="button button-secondary" href="https://www.linkedin.com/in/pranav-hatwar-4a0784278/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">P</span><span>pranav<span class="accent">.</span></span></a><span>Designed &amp; built by Pranav Hatwar</span><span>© <span id="year"></span> · Pune, India</span></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
