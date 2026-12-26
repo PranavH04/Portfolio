@@ -1,27 +1,44 @@
-# Pranav Hatwar — Cloud & DevOps Portfolio
+# Pranav Hatwar | Cloud & DevOps Portfolio
 
-A responsive, dark-themed static portfolio built with HTML, CSS and vanilla JavaScript. It can be hosted for free with GitHub Pages.
+Welcome to my personal portfolio website! 👋
 
-## Before publishing
-1. Replace `YOUR_EMAIL@example.com` in `index.html` with your real email address (search and replace all occurrences).
-2. Replace the LinkedIn placeholder URL `https://www.linkedin.com/` with your profile URL.
-3. Update project GitHub links to the exact repositories for:
-   - Java + Jenkins CI/CD
-   - Django Notes App
-   - Node.js Docker Automation
-4. Add your resume PDF and link it from the hero section if desired.
+I'm **Pranav Hatwar**, a Computer Engineering graduate passionate about Cloud Computing, DevOps, AWS, and Automation.
 
-## Run locally
-Open `index.html` in a browser. For a local development server, use the VS Code Live Server extension.
+This portfolio showcases my technical skills, projects, learning journey, and professional background in Cloud and DevOps engineering.
 
-## Publish with GitHub Pages
-1. Create a public repository named `portfolio` under `PranavH04`.
-2. Upload the contents of this folder to the repository root (not the enclosing folder).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
+## 🌐 About the Website
 
-Your expected URL will be: `https://pranavh04.github.io/portfolio/`
+A modern, responsive portfolio website featuring a clean dark-themed design. It serves as my professional online presence, highlighting my hands-on experience and technical projects.
 
-## Tech
-HTML5 · CSS3 · Vanilla JavaScript · GitHub Pages
+## 🚀 What You'll Find Here
+
+- **About Me:** My background, interests, and career goals.
+- **Technical Skills:** Cloud, DevOps, Linux, AWS, Docker, Kubernetes, Jenkins, and more.
+- **Projects:** Hands-on projects demonstrating CI/CD automation, containerization, and application deployment.
+- **Experience:** My internship and practical learning experience.
+- **Contact:** Links to connect with me professionally.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- Git & GitHub
+- GitHub Pages
+
+## 📂 Featured Projects
+
+| Project | Description |
+|---|---|
+| Java + Jenkins CI/CD | Automated build and deployment pipeline |
+| Django Notes App | Containerized Django application with Kubernetes |
+| Node.js Docker Automation | Docker-based application with CI/CD automation |
+
+## 🔗 Connect With Me
+
+- **GitHub:** [PranavH04](https://github.com/PranavH04)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+
+---
+
+⭐ Thanks for visiting my portfolio! Feel free to explore my projects and connect with me.
